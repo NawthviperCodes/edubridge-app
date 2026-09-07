@@ -4,7 +4,7 @@
 
 **Live application:** https://edubridge-app.onrender.com/
 
-## ❌ The Problem
+##  The Problem
 
 Many students face a common challenge:
 
@@ -16,37 +16,37 @@ As a result, students are left with **fewer learning opportunities** and sometim
 
 ---
 
-## ✅ The Solution: EduBridge
+##  The Solution: EduBridge
 
 EduBridge was built to address this problem head-on. It’s a **web-based platform** that allows students to:
 
-* 🔍 **Browse modules** offered by partner universities
-* 📝 **Register instantly** for external courses without transferring institutions
-* 📄 **Download proof of registration & results** in PDF
-* 📊 **Track status** of enrolled modules in real time
+*  **Browse modules** offered by partner universities
+*  **Register instantly** for external courses without transferring institutions
+*  **Download proof of registration & results** in PDF
+*  **Track status** of enrolled modules in real time
 
 For universities, it provides:
 
-* 👩‍🏫 Easy course management tools
-* 🔗 A framework for **cross-institutional collaboration**
-* ⚡ Reduced admin workload with digital automation
+*  Easy course management tools
+*  A framework for **cross-institutional collaboration**
+*  Reduced admin workload with digital automation
 
 ---
 
-## 🌍 Future Potential
+##  Future Potential
 
 Right now, EduBridge demonstrates the concept with secure logins, course catalogs, and registration. But the **vision goes further**:
 
-* 🤝 Build full partnerships between universities
-* 🔄 Enable **credit transfers** across institutions seamlessly
-* 📡 Integrate with existing academic systems (APIs)
-* 🌐 Expand inclusivity by giving every student access to the courses they need
+* Build full partnerships between universities
+* Enable **credit transfers** across institutions seamlessly
+*  Integrate with existing academic systems (APIs)
+*  Expand inclusivity by giving every student access to the courses they need
 
 EduBridge is not just a project — it’s a **scalable solution** that can change how universities share knowledge.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Backend:** FastAPI (Python)
 * **Database:** PostgreSQL
@@ -79,13 +79,13 @@ credentials.
 
 ---
 
-## 🌟 Impact on Students
+##  Impact on Students
 
-* 🎯 **Access modules beyond home university**
-* ⏳ **Save time** with instant digital registration
-* 📈 **Wider academic opportunities** for growth and specialization
-* 🏆 **Equity in education**: everyone gets the chance to learn what they need
+*  **Access modules beyond home university**
+*  **Save time** with instant digital registration
+* **Wider academic opportunities** for growth and specialization
+* **Equity in education**: everyone gets the chance to learn what they need
 
 ---
 
-💡 *EduBridge demonstrates how thoughtful software design can solve real educational barriers while showcasing skills in full-stack web development, database design, and cloud deployment.*
+ *EduBridge demonstrates how thoughtful software design can solve real educational barriers while showcasing skills in full-stack web development, database design, and cloud deployment.*
